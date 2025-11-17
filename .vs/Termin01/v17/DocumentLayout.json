@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Aleksa\\Downloads\\Termin01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\student\\student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\student\\student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\models\\subjectmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\models\\subjectmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\subject\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\subject\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|d:\\aleksa\\downloads\\termin01\\webapplicationmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1784AEBD-CDEA-41E0-A90F-1755351328C2}|WebApplicationMVC\\WebApplicationMVC.csproj|solutionrelative:webapplicationmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "WebApplicationMVC\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T17:46:04.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "bootstrap-utilities.css",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeToolTip": "WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ViewState": "AgIAABoBAAAAAAAAAAAvwDABAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-12T16:43:40.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "bootstrap-reboot.css",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeToolTip": "WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-12T16:43:34.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AgIAAGkFAAAAAAAAAAAvwEkFAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-12T16:43:16.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "WebApplicationMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAABMIAAAAAAAAAIAwwJcHAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-12T16:06:32.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WebApplicationMVC\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-12T16:05:02.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SubjectModel.cs",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Models\\SubjectModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Models\\SubjectModel.cs",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Models\\SubjectModel.cs",
+              "RelativeToolTip": "WebApplicationMVC\\Models\\SubjectModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:54:19.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:38:42.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Student\\Student.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\Student\\Student.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Student\\Student.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\Student\\Student.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T18:35:06.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T19:44:10.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Models\\StudentModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Models\\StudentModel.cs",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Models\\StudentModel.cs",
+              "RelativeToolTip": "WebApplicationMVC\\Models\\StudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T17:46:57.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Subject\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\Subject\\Details.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Subject\\Details.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\Subject\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:50:39.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SubjectController.cs",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Controllers\\SubjectController.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Controllers\\SubjectController.cs",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Controllers\\SubjectController.cs",
+              "RelativeToolTip": "WebApplicationMVC\\Controllers\\SubjectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:45:30.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApplicationMVC\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T15:36:30.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:35:28.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:35:27.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:35:11.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:35:02.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\appsettings.json",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\appsettings.json",
+              "RelativeToolTip": "WebApplicationMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T15:34:57.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplicationMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T17:15:26.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebApplicationMVC\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:52:27.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApplicationMVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:34:54.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC\\Program.cs",
+              "ToolTip": "D:\\Aleksa\\Downloads\\Termin01\\WebApplicationMVC\\Program.cs",
+              "RelativeToolTip": "WebApplicationMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:36:52.547Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
